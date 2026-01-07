@@ -1,0 +1,84 @@
+
+* {font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+img {height: 380px;
+display: flex;
+flex-wrap: wrap;
+margin: 5px;
+padding: 5x;
+justify-content: space-between;
+
+}
+
+
+body{
+  background-image: linear-gradient(35deg, rgba(174, 177, 178, 0.795), rgb(2, 71, 90));
+background-size: auto;
+text-align: center;
+margin: 10px;}
+
+
+header { display: flex;
+  justify-content: space-between;
+;}
+
+.diam {height: 55px;
+padding: 10px;
+margin: 10px;}
+
+.login {height: 40px;
+padding: 10px;
+margin: 10px;
+background-color: rgb(202, 231, 242);
+border-radius: 50%;
+color: rgb(2, 71, 90);
+font-weight: 300;
+}
+
+.sec1 {color: silver;
+font-size: 2.4rem;
+font-weight: 500;
+-webkit-text-stroke: 1.5px;
+-webkit-text-stroke-color: rgb(8, 78, 78);}
+
+.sec2 {color: silver;
+}
+
+.titulos {display: flex;
+  justify-content: center;
+flex-wrap: wrap;
+overflow: auto;
+padding: 10px;
+margin-left: 10px;
+margin-right: 10px;}
+
+
+.sec3 {color: rgb(99, 98, 98);
+font-size: 1.5rem;
+height: 100vh;
+width:100vw;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+padding-bottom: 5px;
+}
+
+.entrar {height: 40px;
+padding: 10px;
+margin: 15px;
+background-color: rgb(202, 231, 242);
+border-radius: 50%;
+color: rgb(2, 71, 90);
+font-weight: 700;
+display: flex;
+justify-content: center;
+
+}
+
+
+.livro {margin: 8px 4px 8px 4px;}
+
+#bot ::selection {display: flex;
+justify-content: center;
+align-items: flex-end;}
